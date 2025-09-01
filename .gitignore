@@ -1,0 +1,7 @@
+node_modules/
+.expo/
+.log
+build/
+dist/
+.DS_Store
+Thumbs.db
